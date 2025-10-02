@@ -1,35 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> AFSA foundation of South Africa| Home </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AFSA Foundation of South Africa | Volunteer</title>
+  <link rel="stylesheet" href="advanced.css">
 </head>
 <body>
-    <header>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about us.html">Our About</a>
+      <a href="focus area.html">Our Focus Area</a>
+      <a href="original content.html">Our Original Content</a>
+      <a href="volunteer page.html" class="active">Our Volunteer Page</a>
+      <a href="work page.html">Our Work Page</a>
+      <a href="donate page.html">Our Donate Page</a>
+      <a href="contact page.html">Our Contact Page</a>
+    </nav>
+  </header>
 
-        <nav>
-            <a href=" index.html" > Home</a>
-            <a href="About us " > Our About</a>
-            <a href=" focus area " > Our focus area</a>
-            <a href=" original content " > Our original content</a>
-            <a href=" valunteer page " > Our volunteer page</a>
-            <a href="work page.html" > Our work page</a>
-            <a href="donate page.html" > Our donate page</a>
-            <a href="contact page.html" > Our contact page</a>
+  <main class="volunteer-page">
+    <h1>Volunteer with Us</h1>
+    <p>If you’re interested in joining AFSA as a volunteer, please fill out the form below. We value your passion and commitment to helping communities thrive.</p>
 
-        </nav>
-    </header>
+    <form action="#" method="post" class="volunteer-form">
+      <div class="form-group">
+        <label for="name">First Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your first name" required>
+      </div>
 
-     <main class =" Out Volunteer page "> 
-       
-        <h1> Info how people apply </h1>
-        <p> </p>
+      <div class="form-group">
+        <label for="surname">Last Name</label>
+        <input type="text" id="surname" name="surname" placeholder="Enter your last name" required>
+      </div>
 
-        <h2> Application Forms </h2>
+      <div class="form-group">
+        <label for="address">Address</label>
+        <input type="text" id="address" name="address" placeholder="Enter your address" required>
+      </div>
 
-        
-    </main>
-    
+      <div class="form-group">
+        <label for="interest">Why do you want to join AFSA?</label>
+        <textarea id="interest" name="interest" rows="4" placeholder="Write a short motivation..." required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="contact">Contact Number</label>
+        <input type="tel" id="contact" name="contact" placeholder="+27 123 456 7890" required pattern="^\+27\s?\d{2,3}\s?\d{3}\s?\d{4}$">
+      </div>
+
+      <div class="form-actions">
+        <input type="submit" value="Submit Application" class="submit-btn">
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>AIDS Foundation of South Africa © All Rights Reserved.</p>
+  </footer>
 </body>
 </html>
